@@ -2,18 +2,17 @@ This is provided by berniesanders.com. It appears to be straightforward to query
 
 ## Sample request:
 
-```
 https://go.berniesanders.com/page/event/search_results?orderby=zip_radius&zip_radius%5b0%5d=94117&zip_radius%5b1%5d=2&country=US&radius_unit=mi&format=json
-```
+
 
 ### Parameters:
 
-```
-* orderby - the field you are ordering the search results by
-* zip_radius[] - appears to be a tuple of zip code and search radius
-* country - USA! USA! USA!
-* radius_unit - the unit for the search radius in zip_radius[] - I've only tried miles.
-* format - specifies the response format (I've only managed to get JSON working, XML blows up). 
+
+* `orderby` - the field you are ordering the search results by
+* `zip_radius[]` - appears to be a tuple of zip code and search radius
+* `country` - USA! USA! USA!
+* `radius_unit` - the unit for the search radius in `zip_radius[]` - I've only tried miles.
+* `format` - specifies the response format (I've only managed to get JSON working, XML blows up). 
 
 ## Sample response:
 
